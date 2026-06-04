@@ -15,6 +15,6 @@ jobs:
     - uses: quicklysign/wiki-from-folder@v1
       with:
         folders:
-          - ChangeLog
+          - wiki
         sidebar: true
         clear-wiki: true

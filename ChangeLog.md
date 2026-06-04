@@ -1,21 +1,35 @@
-**ChangeLog Index — ChangeLog/**
+# 04062026
 
-- **Purpose**: Place individual changelog pages in the `ChangeLog/` folder and they will be listed here for the wiki to surface.
-- **File format**: Create files named like `DDMMYYYY-my-change.md` inside `ChangeLog/`.
-- **Template**: copy this header into new files:
-
-```
----
-title: Short title for this changelog
-date: YYYY-MM-DD
----
-
-# Changelog — Short title
-
-- Summary of changes
-- Bug fixes
+## `temple/build.gradle.kts`
+Based on [Error Prone Documentation](https://errorprone.info/docs/installation), it requires a minimum JDK 21
+```text
+ Please note that Error Prone must be run on JDK 21 or newer. 
 ```
 
-- **Manual listing**: add links below in this file.
+Hence the following change is made 
+```kts
+toolchain {
+        languageVersion.set(JavaLanguageVersion.of(20)) --> 21
+    }
+```
 
-- [04062026_InitialSetup.md](ChangeLog/04062026_InitialSetup.md)
+Due to incompatibility with 
+```kts
+    id("net.ltgt.errorprone") version "latest.release"
+```
+and
+```kts
+    errorprone("com.google.errorprone:error_prone_core:latest.release")
+```
+
+Incompatible plugin error 
+```bash
+ Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':temple:compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+```
+
+fixed by changing the lombok version as per latest documentation by [io.freefair.lombok](https://plugins.gradle.org/plugin/io.freefair.lombok)
+
+```kts
+id("io.freefair.lombok") version "8.0.1" --> id("io.freefair.lombok") version "9.5.0"
+ ```
