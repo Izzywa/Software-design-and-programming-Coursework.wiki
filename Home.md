@@ -14,4 +14,4 @@ find ChangeLog -type f -name '*.md' -print0 \
 	| xargs -0 -n1 -I{} bash -c 'name=$(basename "{}") ; echo "- [${name}](ChangeLog/${name})"'
 ```
 
-- You can paste the output above into `ChangeLog.md` to create a manual ordered list.
+- You can paste the output above into `_Sidebar.md` to create a manual ordered list.
