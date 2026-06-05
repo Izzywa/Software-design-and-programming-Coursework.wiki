@@ -42,7 +42,7 @@ Google guava dependency updated following dependency warning
 implementation("com.google.guava:guava:31.1-jre") --> implementation("com.google.guava:guava:32.0.1-android")
 ```
 
-```bash
+```text
 Dependency maven:com.google.guava:guava:31.1-jre is vulnerable
 
 Update to unaffected version 32.0.1-android
