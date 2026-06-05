@@ -14,6 +14,7 @@ toolchain {
 ```
 
 Due to incompatibility with 
+
 ```kts
     id("net.ltgt.errorprone") version "latest.release"
 ```
