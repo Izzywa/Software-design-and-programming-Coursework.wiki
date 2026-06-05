@@ -37,8 +37,8 @@ id("io.freefair.lombok") version "8.0.1" --> id("io.freefair.lombok") version "9
 
 ## Google guava vulnerability
 Google guava dependency updated following dependency warning
-kts
-```
+
+```kts
 implementation("com.google.guava:guava:31.1-jre") --> implementation("com.google.guava:guava:32.0.1-android")
 ```
 
