@@ -1,5 +1,3 @@
-# Restriction on push to `main` branch
-
 ## Require approval of the most recent reviewable push
 the most recent reviewable push must be approved by someone other than the person who pushed it.
 
