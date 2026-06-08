@@ -15,3 +15,4 @@ Create a new branch from/ checkout a branch by clicking the bottom left branch i
 
 ## Deleting branch after pull request merged
 Once the pull request is merged, the branch could be deleted to [declutter the repository](https://medium.com/@pipulpant/why-you-should-delete-merged-branches-in-git-c04f3f5d5948)
+
