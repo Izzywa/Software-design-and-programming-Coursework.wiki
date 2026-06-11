@@ -16,3 +16,8 @@ Create a new branch from/ checkout a branch by clicking the bottom left branch i
 ## Deleting branch after pull request merged
 Once the pull request is merged, the branch could be deleted to [declutter the repository](https://medium.com/@pipulpant/why-you-should-delete-merged-branches-in-git-c04f3f5d5948)
 
+## The Pull Request will need to pass the checks before allowed to merge
+The `build` check will run the [`verify_build.yml`](https://github.com/Izzywa/Software-design-and-programming-Coursework/blob/main/.github/workflows/verify_build.yml) action to try building the project.
+
+Failed build will not be allowed to merge into the `main` branch
+- As JUnit is included in the build, any test cases that fail will also cause this check to fail
