@@ -7,5 +7,6 @@ Welcome to the Group S wiki!
 - [Trello](https://github.com/Izzywa/Software-design-and-programming-Coursework/wiki/Trello) - note on actions that could be taken on trello
 
 **Changelog files**
-- [04062026](https://github.com/Izzywa/Software-design-and-programming-Coursework/wiki/04062026_InitialSetup)
-- [06062026](https://github.com/Izzywa/Software-design-and-programming-Coursework/wiki/06062026)
+- [4 June 2026](https://github.com/Izzywa/Software-design-and-programming-Coursework/wiki/20260605_InitialSetup)
+- [6 June 2026](https://github.com/Izzywa/Software-design-and-programming-Coursework/wiki/20260606)
+- [11 June 2026](https://github.com/Izzywa/Software-design-and-programming-Coursework/wiki/20260611)
