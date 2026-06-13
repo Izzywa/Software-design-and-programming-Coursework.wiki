@@ -1,7 +1,8 @@
 # `temple/build.gradle.kts`
 ---
 Author: Najwa
----
+___
+
 
 ## Error Prone incompatibility
 Based on [Error Prone Documentation](https://errorprone.info/docs/installation), it requires a minimum JDK 21
