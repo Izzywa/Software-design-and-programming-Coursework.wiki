@@ -11,3 +11,6 @@ Welcome to the Group S wiki!
 - [6 June 2026](https://github.com/Izzywa/Software-design-and-programming-Coursework/wiki/20260606)
 - [11 June 2026](https://github.com/Izzywa/Software-design-and-programming-Coursework/wiki/20260611)
 - [13 June 2026](https://github.com/Izzywa/Software-design-and-programming-Coursework/wiki/20260613)
+
+**Other Documentations**
+- [Google docs](https://docs.google.com/document/d/1YXmdBGy1gI74YXTRhwJSareS8Y_BwPqtqg8dB6rk4uc/edit?usp=sharing) - Contains meeting minutes and other shared documentations
