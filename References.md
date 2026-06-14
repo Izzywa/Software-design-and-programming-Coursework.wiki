@@ -11,3 +11,12 @@ https://medium.com/@pipulpant/why-you-should-delete-merged-branches-in-git-c04f3
 
 ### Using JUnit 5 With Gradle's Kotlin DSL | by Tom Gregory | Tom Gregory
 https://tomgregory.com/using-junit-5-with-gradle-kotlin-dsl
+
+### JavaDoc | Gradle
+https://docs.gradle.org/current/dsl/org.gradle.api.tasks.javadoc.Javadoc.html#org.gradle.api.tasks.javadoc.Javadoc:excludes
+
+### Comment on the online forum post Should generated documentation be stored in a Git repository? | software engineering stack exchange
+https://softwareengineering.stackexchange.com/a/391805
+
+### `<tt>` HTML teletype text element | MDN
+https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/tt
