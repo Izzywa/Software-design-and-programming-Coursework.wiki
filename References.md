@@ -23,3 +23,6 @@ https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/tt
 
 ### Function Interface | Oracle
 https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html
+
+### Factory Method | Refactoring Guru
+https://refactoring.guru/design-patterns/factory-method/java/example
