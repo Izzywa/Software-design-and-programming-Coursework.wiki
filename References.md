@@ -20,3 +20,6 @@ https://softwareengineering.stackexchange.com/a/391805
 
 ### `<tt>` HTML teletype text element | MDN
 https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/tt
+
+### Function Interface | Oracle
+https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html
