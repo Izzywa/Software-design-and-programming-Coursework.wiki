@@ -26,3 +26,9 @@ https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html
 
 ### Factory Method | Refactoring Guru
 https://refactoring.guru/design-patterns/factory-method/java/example
+
+### Best practices for writing code comments | Ellen Spertus
+https://stackoverflow.blog/2021/12/23/best-practices-for-writing-code-comments/
+
+### Chapter 10: Writing Code In A Team > Documenting Code > Code Comments | D. de Wilde, F. Kassapian, and J. Gligorevic, Fundamentals of Analytics Engineering. 2024 
+https://learning.oreilly.com/library/view/fundamentals-of-analytics/9781837636457/B19305_10.xhtml#_idParaDest-189
