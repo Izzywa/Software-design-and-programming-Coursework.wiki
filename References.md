@@ -35,3 +35,6 @@ https://learning.oreilly.com/library/view/fundamentals-of-analytics/978183763645
 
 ### Issue and Pull Request templates | Ben Bleikamp
 https://github.blog/developer-skills/github/issue-and-pull-request-templates/
+
+### Testing in Java & JVM projects | Gradle
+https://docs.gradle.org/current/userguide/java_testing.html
