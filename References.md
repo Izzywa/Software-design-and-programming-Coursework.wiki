@@ -38,3 +38,15 @@ https://github.blog/developer-skills/github/issue-and-pull-request-templates/
 
 ### Testing in Java & JVM projects | Gradle
 https://docs.gradle.org/current/userguide/java_testing.html
+
+### Java formatting and linting | Visual Studio Code
+https://code.visualstudio.com/docs/java/java-linting
+
+### Different ways of specifying error bars | Matplotlib
+https://matplotlib.org/stable/gallery/statistics/errorbar_features.html
+
+### Java – Write to File | Baeldung
+https://www.baeldung.com/java-write-to-file
+
+### Factory method pattern
+https://refactoring.guru/design-patterns/factory-method
