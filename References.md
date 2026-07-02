@@ -50,3 +50,6 @@ https://www.baeldung.com/java-write-to-file
 
 ### Factory method pattern
 https://refactoring.guru/design-patterns/factory-method
+
+### Creating and Starting Java Threads | Jakob Jenkov
+https://jenkov.com/tutorials/java-concurrency/creating-and-starting-threads.html
