@@ -53,3 +53,6 @@ https://refactoring.guru/design-patterns/factory-method
 
 ### Creating and Starting Java Threads | Jakob Jenkov
 https://jenkov.com/tutorials/java-concurrency/creating-and-starting-threads.html
+
+### The Thread.join() Method in | Eric Martin
+https://www.baeldung.com/java-thread-join
